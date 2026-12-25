@@ -1,0 +1,42 @@
+/* Colors, fonts, the top bar and buttons. Used on every page. */
+
+/* COLORS. light-dark(a, b) uses a in light mode and b in dark mode.
+   Change a color here and it updates across the whole site.
+   The site follows the visitor's device until they use the switch in the footer.
+   The switch puts data-mode="light" or "dark" on <html>, which picks the matching rule. */
+:root{ color-scheme:light dark; --bg:light-dark(#fff,#17182a); --ink:light-dark(#1f2140,#f1eef4); --soft:light-dark(#565872,#b9b8cc); --line:light-dark(#d9d7e2,#383a55); --tint:light-dark(#f2edfb,#24253d); --pop:light-dark(#a32c6b,#f09cc4); --deep:#24264a }
+
+:root[data-mode=light] { color-scheme: light; }
+:root[data-mode=dark] { color-scheme: dark; }
+
+/* BASICS: page defaults, fonts and headings */
+*{ box-sizing:border-box; min-width:0 }
+[hidden]{ display:none!important }
+body{ margin:0; background:var(--bg); color:var(--ink); font:16.5px/1.65 Mulish,system-ui,sans-serif; overflow-x:clip; min-height:100vh; display:flex; flex-direction:column }
+main{ flex:1 }
+a{ color:var(--pop); text-underline-offset:3px }
+:focus-visible{ outline:3px solid var(--pop); outline-offset:3px }
+h1,h2,h3,.me,dt,.flow b{ font-variant-numeric:lining-nums; font-family:"Cormorant Garamond",Georgia,serif }
+h1,h2,h3{ font-weight:600; line-height:1.08; margin:0; text-wrap:balance }
+h1{ font-size:clamp(42px,6vw,62px) }
+h2{ font-size:clamp(30px,3.5vw,38px) }
+h3{ font-size:25px }
+p{ margin:.7em 0; max-width:66ch }
+img{ display:block; max-width:100%; height:auto }
+
+/* .in keeps content in a centered column, on every page */
+.in{ width:100%; max-width:1160px; margin:auto; padding-inline:max(16px,4vw) }
+
+/* TOP BAR: name, tabs and Resume button. "sticky" keeps it on screen. */
+header{ position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line) }
+header .in{ display:flex; flex-wrap:wrap; align-items:center; gap:0 28px }
+.me{ font-weight:700; font-size:26px; line-height:1.2; color:var(--ink); text-decoration:none; margin-right:auto; padding:14px 0 }
+nav{ display:flex; gap:26px }
+nav a{ color:var(--soft); text-decoration:none; padding:16px 0 13px; border-bottom:3px solid transparent; font-size:16px }
+nav a:hover{ color:var(--ink) }
+nav a[aria-current]{ color:var(--ink); border-color:var(--pop) }
+
+/* BUTTONS */
+.btn{ display:inline-flex; align-items:center; min-height:44px; padding:0 20px; border-radius:6px; background:var(--deep); color:#fff; text-decoration:none; font-weight:500 }
+header .btn{ min-height:40px; padding:0 16px; font-size:16px }
+.btn:hover{ background:#3a3d70 }

@@ -1,0 +1,9 @@
+/* How the site looks on paper. Loaded last so it wins over the other files. */
+
+/* WHEN PRINTED: paper is white, so use the light colors. Last, so it wins over the rules above. */
+@media print {
+  :root, :root[data-mode] { color-scheme: light; }
+  header, footer, .ph .art, .night { display: none; }
+  .hero, .ph, .tint, .cities p { background: none; }
+  .cities p, .cities b { color: var(--ink); }
+}
