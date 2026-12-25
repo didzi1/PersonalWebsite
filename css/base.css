@@ -4,7 +4,23 @@
    Change a color here and it updates across the whole site.
    The site follows the visitor's device until they use the switch in the footer.
    The switch puts data-mode="light" or "dark" on <html>, which picks the matching rule. */
-:root{ color-scheme:light dark; --bg:light-dark(#fff,#17182a); --ink:light-dark(#1f2140,#f1eef4); --soft:light-dark(#565872,#b9b8cc); --line:light-dark(#d9d7e2,#383a55); --tint:light-dark(#f2edfb,#24253d); --pop:light-dark(#a32c6b,#f09cc4); --deep:#24264a }
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f7f8, #1c1f21);      /* page background */
+  --tint: light-dark(#e6ecef, #25292c);    /* shaded sections */
+  --ink: light-dark(#20262a, #eceeef);     /* main text */
+  --soft: light-dark(#545d63, #b0b7bb);    /* quieter text, such as dates */
+  --line: light-dark(#d1d8dc, #3a4145);    /* thin dividing lines */
+  --pop: light-dark(#1f5872, #93bfd3);     /* the accent: links, line art, open tab */
+  --deep: light-dark(#1d4457, #233f4d);    /* solid blocks: buttons, skyline strip, footer */
+  --hover: #2f5f76;                        /* buttons when pointed at */
+
+  /* Always dark, in both modes: the photo viewer and the bridge at night */
+  --night: #17191b;
+  --night-bar: #222527;
+  --night-ink: #eef0f0;
+  --night-line: #7d868a;
+}
 
 :root[data-mode=light] { color-scheme: light; }
 :root[data-mode=dark] { color-scheme: dark; }
@@ -39,4 +55,4 @@ nav a[aria-current]{ color:var(--ink); border-color:var(--pop) }
 /* BUTTONS */
 .btn{ display:inline-flex; align-items:center; min-height:44px; padding:0 20px; border-radius:6px; background:var(--deep); color:#fff; text-decoration:none; font-weight:500 }
 header .btn{ min-height:40px; padding:0 16px; font-size:16px }
-.btn:hover{ background:#3a3d70 }
+.btn:hover{ background:var(--hover) }

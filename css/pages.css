@@ -42,14 +42,14 @@ li{ margin:.35em 0; max-width:66ch }
 .cv .l{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 20px; margin-top:16px }
 
 /* FOOTER */
-footer{ background:var(--deep); color:#e4e2ef; font-size:15px }
+footer{ background:var(--deep); color:#e8eaea; font-size:15px }
 footer .in{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 32px; padding-block:26px }
 footer a{ color:#fff }
 footer p{ margin:0 }
 /* The light and dark switch sits at the far right */
-#mode { min-height: 44px; margin-left: auto; padding: 0 16px; border: 1.5px solid #8a8dbb; border-radius: 6px; background: none; color: #fff; font: 500 15px Mulish, system-ui, sans-serif; cursor: pointer; }
-#mode:hover { background: #3a3d70; }
-#mode:focus-visible { outline-color: #f09cc4; }
+#mode { min-height: 44px; margin-left: auto; padding: 0 16px; border: 1.5px solid #a3abab; border-radius: 6px; background: none; color: #fff; font: 500 15px Mulish, system-ui, sans-serif; cursor: pointer; }
+#mode:hover { background: var(--hover); }
+#mode:focus-visible { outline-color: #fff; }
 /* Screens 820px wide or less */
 @media(max-width:820px){
   .three,.shots,.two,.wide,.job{ grid-template-columns:minmax(0,1fr) }
@@ -62,7 +62,6 @@ footer p{ margin:0 }
 .three .date{ color:var(--ink); font-weight:500; margin:.4em 0 0 }
 .three .all{ grid-column:1/-1; display:flex; flex-wrap:wrap; gap:8px 28px }
 .grp{ padding-bottom:18px }
-.tint .job,.tint .cl{ border-color:light-dark(#dcd3ee,#383a55) }
 
 /* EDUCATION: one row per class */
 .cl{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.7fr); gap:4px 48px; padding-block:20px; border-top:1px solid var(--line) }

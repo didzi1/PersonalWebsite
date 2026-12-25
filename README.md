@@ -28,7 +28,7 @@ There is nothing to install. An internet connection is needed only to load the f
 | `css/base.css` | Colors, fonts, top bar and buttons |
 | `css/pages.css` | Layout of each page, plus the footer |
 | `css/photos.css` | Photo previews and the pop-up viewer |
-| `css/skyline.css` | The sky, line art, page headers and accent colors |
+| `css/skyline.css` | The line art, the skyline and the page headers |
 | `css/bridge.css` | The Light the Bridge scene |
 | `css/print.css` | How the site looks on paper |
 | `js/tabs.js` | Switches between pages |
@@ -40,7 +40,7 @@ There is nothing to install. An internet connection is needed only to load the f
 ## Making changes
 
 - **Text:** edit `index.html`. Each page starts with a comment, such as `EXPERIENCE`.
-- **Colors:** edit the top of `css/base.css`. Each page's accent color is in `css/skyline.css`.
+- **Colors:** edit the top of `css/base.css`. Every color has a name there, such as `--pop` for the accent.
 - **Light shows:** each show is a short function in `js/bridge.js`.
 - **Style order:** keep the stylesheets in the same order in `index.html`, because later files override earlier ones.
 

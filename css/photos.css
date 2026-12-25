@@ -10,14 +10,14 @@
 .big a{ width:168px }
 
 /* PHOTO VIEWER: the pop-up that shows a full photo */
-dialog{ border:0; padding:0; margin:auto; background:#17182a; color:#f1eef4; border-radius:8px; width:max-content; max-width:min(1100px,94vw); max-height:94dvh; overflow:auto }
+dialog{ border:0; padding:0; margin:auto; background:var(--night); color:var(--night-ink); border-radius:8px; width:max-content; max-width:min(1100px,94vw); max-height:94dvh; overflow:auto }
 dialog::backdrop{ background:#0b0c18d9 }
 dialog img{ margin:auto; max-width:100%; max-height:calc(94dvh - 130px); width:auto }
 .bar{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; padding:12px 16px }
 .bar p{ margin:0; flex:1 1 220px; font-size:16px; line-height:1.4 }
-.bar button{ min-height:44px; padding:0 14px; border:0; border-radius:6px; background:#4a4d85; color:#fff; font:500 15px Mulish,system-ui,sans-serif; cursor:pointer }
-.bar button:hover{ background:#5b5fa0 }
-.bar button:focus-visible{ outline-color:#f09cc4 }
+.bar button{ min-height:44px; padding:0 14px; border:0; border-radius:6px; background:#454b4e; color:#fff; font:500 15px Mulish,system-ui,sans-serif; cursor:pointer }
+.bar button:hover{ background:#596165 }
+.bar button:focus-visible{ outline-color:#fff }
 /* Screens 600px wide or less */
 @media(max-width:600px){
   .bar p{ flex-basis:100% }

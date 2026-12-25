@@ -1,4 +1,4 @@
-/* The sky, the line drawings, page headers and each page's accent color. */
+/* The line drawings, the skyline on Home and the page headers. */
 
 /* LINE DRAWINGS. "fill: none" plus a stroke is what makes them line art. */
 .art{ display:block; fill:none; stroke:var(--pop); stroke-width:2; stroke-linejoin:round; stroke-linecap:round; overflow:visible }
@@ -9,7 +9,7 @@
 .hero{ padding-top:clamp(36px,6vh,64px); overflow:hidden }
 .hero h1{ font-size:clamp(54px,9vw,96px); line-height:1 }
 .hero .in p{ font-size:clamp(18px,2vw,21px); max-width:46ch; margin:14px 0 24px }
-.hero .btn{ margin:0 10px 10px 0; background:light-dark(#24264a,#f1eef4); color:light-dark(#fff,#1f2140) }
+.hero .btn{ margin:0 10px 10px 0; background:light-dark(var(--deep),var(--ink)); color:light-dark(#fff,var(--bg)) }
 .hero .btn+.btn{ background:none; color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink) }
 
 /* HOME: Seattle and Milwaukee skylines, side by side */
@@ -37,7 +37,7 @@
 .stops>div:not(.all)::before{ content:""; position:absolute; top:-9px; left:0; width:16px; height:16px; border-radius:50%; background:var(--bg); border:2px solid var(--pop) }
 .stops .all{ padding-top:28px }
 
-/* PAGE HEADERS: the color band with a landmark on the right */
+/* PAGE HEADERS: the title on the left, a landmark on the right */
 .ph{ border-bottom:2px solid var(--pop); margin-bottom:36px }
 .ph .in{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; padding-top:40px }
 .ph .in>div{ padding-bottom:30px }
@@ -67,42 +67,15 @@
   .ph .in>div{ padding-bottom:6px }
 }
 
-/* THE SKY: one gradient ("ombre") from the page color down to a pink horizon.
-   Home and every page header share it, so changing it here changes them all.
-   --skyline is the color of the line art and ground line drawn on top of it. */
-:root { --skyline: light-dark(#3a3b66, #f4e3ea); }
-.hero, .ph { background: linear-gradient(
-  light-dark(#ffffff, #17182a) 0%,
-  light-dark(#ffffff, #1c1c36) 35%,
-  light-dark(#ebe3f8, #3a2a50) 68%,
-  light-dark(#dfc5e3, #754259) 100%); }
-.hero .art, .ph .art { stroke: var(--skyline); }
-.ph { border-bottom-color: var(--skyline); }
 /* The blue strip under the skyline, like Puget Sound and Lake Michigan */
 .cities { padding-bottom: 0; }
 .cities > div { display: flex; flex-direction: column; }
 .cities .art { flex: none; margin-bottom: -2px; }
 /* max-width: none lets the strip fill the whole width (other paragraphs stop at 66 characters) */
-.cities p { max-width: none; height: 100%; margin: 0; padding-block: 18px 24px; background: light-dark(#474a7d, #1a2f45); color: #e9f1f6; }
+.cities p { max-width: none; height: 100%; margin: 0; padding-block: 18px 24px; background: var(--deep); color: #eef0f0; }
 .cities b { color: #fff; }
-.cities div + div p { box-shadow: -1px 0 light-dark(#474a7d, #1a2f45); }
+.cities div + div p { box-shadow: -1px 0 var(--deep); }
 
-/* A COLOR FOR EACH PAGE.
-   --pop is the accent (links, lines, the underline on the open tab). js/tabs.js writes the
-   open page's name into <body data-page="...">, which switches these on. */
-/* Experience: blue */
-nav a[href="#experience"], [data-page=experience] main { --pop: light-dark(#0f6780, #7fd0e4); }
-/* Education: gold */
-nav a[href="#education"], [data-page=education] main { --pop: light-dark(#835500, #f0c35e); }
-/* Projects: coral */
-nav a[href="#projects"], [data-page=projects] main { --pop: light-dark(#ab3a1b, #ff9d7a); }
-/* About: evergreen */
-nav a[href="#about"], [data-page=about] main { --pop: light-dark(#1f6b49, #8fd6a8); }
-/* Links: violet */
-nav a[href="#links"], [data-page=links] main { --pop: light-dark(#6741ad, #c3a9f5); }
+/* Finishing touches: tab hover color and the dots on the Home highlights */
 nav a:hover { color: var(--pop); }
-/* The three stops on Home borrow the page colors */
-.stops > div:nth-child(1) { --pop: light-dark(#0f6780, #7fd0e4); }
-.stops > div:nth-child(2) { --pop: light-dark(#835500, #f0c35e); }
-.stops > div:nth-child(3) { --pop: light-dark(#1f6b49, #8fd6a8); }
 .stops > div:not(.all)::before { background: var(--pop); }

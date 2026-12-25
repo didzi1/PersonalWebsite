@@ -1,13 +1,13 @@
 /* The Light the Bridge scene on the Projects page. */
 
 /* LIGHT THE BRIDGE: the night scene and its buttons (Projects page) */
-.night { margin: 22px 0; border-radius: 8px; overflow: hidden; background: #12132a; }
+.night { margin: 22px 0; border-radius: 8px; overflow: hidden; background: var(--night); }
 .night svg { display: block; width: 100%; height: auto; max-height: 330px; }
-.water { fill: #1a2347; }
-.steel { fill: none; stroke: #6a6d9a; stroke-width: 1.4; }
+.water { fill: #22282b; }
+.steel { fill: none; stroke: var(--night-line); stroke-width: 1.4; }
 #reflection { opacity: .35; }
-.shows { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; background: #1c1d38; }
-.shows button { min-height: 44px; padding: 0 11px; border: 1.5px solid #6d70a5; border-radius: 6px; background: none; color: #fff; font: 500 15px Mulish, system-ui, sans-serif; cursor: pointer; }
-.shows button[aria-pressed=true] { background: #f1eef4; color: #1f2140; }
-.shows button:focus-visible { outline-color: #f09cc4; }
+.shows { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; background: var(--night-bar); }
+.shows button { min-height: 44px; padding: 0 11px; border: 1.5px solid var(--night-line); border-radius: 6px; background: none; color: #fff; font: 500 15px Mulish, system-ui, sans-serif; cursor: pointer; }
+.shows button[aria-pressed=true] { background: var(--night-ink); color: var(--night); }
+.shows button:focus-visible { outline-color: #fff; }
 #pause { min-width: 62px; margin-left: auto; padding: 0 4px; border-color: transparent; text-decoration: underline; text-underline-offset: 3px; }

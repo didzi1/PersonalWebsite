@@ -9,7 +9,6 @@
     const name = location.hash.slice(1);                                  // "#projects" becomes "projects"
     const page = pages.find(p => p.id === 'v-' + name) || pages[0];       // unknown name? show Home
     pages.forEach(p => p.hidden = p !== page);
-    document.body.dataset.page = page.id.slice(2);                        // the CSS uses this to pick the page color
     tabs.forEach(t => {
       if (t.getAttribute('href') === '#' + page.id.slice(2)) t.setAttribute('aria-current', 'page');
       else t.removeAttribute('aria-current');
